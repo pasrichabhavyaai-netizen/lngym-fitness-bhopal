@@ -1,0 +1,62 @@
+[
+  {
+    "id": "strength",
+    "number": "01",
+    "title": "Strength",
+    "subtitle": "Progressive overload, programmed weekly",
+    "duration": "60 min",
+    "intensity": 4,
+    "image": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=1600&q=85",
+    "summary": "Compound lifting structured around a five-week mesocycle. For lifters who want a coach watching every rep.",
+    "bullets": [
+      "Squat, deadlift, bench, press benchmarks",
+      "Form-checked every session",
+      "Strength score reviewed every 4 weeks"
+    ]
+  },
+  {
+    "id": "conditioning",
+    "number": "02",
+    "title": "Conditioning",
+    "subtitle": "Heart-rate-led intervals",
+    "duration": "45 min",
+    "intensity": 5,
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&q=85",
+    "summary": "Energy-system training that builds an engine. Rower, ski-erg, assault bike, sled. No filler.",
+    "bullets": [
+      "Zone 2 base building + threshold blocks",
+      "Heart-rate monitored if you wear a strap",
+      "Small group of eight"
+    ]
+  },
+  {
+    "id": "hyrox",
+    "number": "03",
+    "title": "Hyrox Prep",
+    "subtitle": "Race-specific functional fitness",
+    "duration": "75 min",
+    "intensity": 5,
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1600&q=85",
+    "summary": "Eight stations, eight kilometres, one finish line. We coach the stations, the pacing, and the mental side.",
+    "bullets": [
+      "Wall balls, sled push, burpee broad jumps",
+      "Pacing strategy by athlete",
+      "Race-day taper plan"
+    ]
+  },
+  {
+    "id": "private",
+    "number": "04",
+    "title": "Private Coaching",
+    "subtitle": "One-on-one, by appointment",
+    "duration": "60 min",
+    "intensity": 3,
+    "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1600&q=85",
+    "summary": "A coach, a programme, accountability. For first-time lifters, returning athletes, and anyone training around a constraint.",
+    "bullets": [
+      "Full movement assessment",
+      "Weekly programme tailored to you",
+      "Nutrition baseline included"
+    ]
+  }
+]

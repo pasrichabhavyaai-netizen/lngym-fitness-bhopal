@@ -1,0 +1,34 @@
+[
+  {
+    "id": "trainer-1",
+    "name": "{{TRAINER_1_NAME}}",
+    "role": "Head Coach, Strength",
+    "bio": "{{TRAINER_1_BIO}}",
+    "image": "https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=900&q=85",
+    "instagram": "https://www.instagram.com/lngymfitnesscenter"
+  },
+  {
+    "id": "trainer-2",
+    "name": "{{TRAINER_2_NAME}}",
+    "role": "Conditioning Lead",
+    "bio": "{{TRAINER_2_BIO}}",
+    "image": "https://images.unsplash.com/photo-1594381898411-846e7d193883?w=900&q=85",
+    "instagram": "https://www.instagram.com/lngymfitnesscenter"
+  },
+  {
+    "id": "trainer-3",
+    "name": "{{TRAINER_3_NAME}}",
+    "role": "Hyrox Specialist",
+    "bio": "{{TRAINER_3_BIO}}",
+    "image": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=900&q=85",
+    "instagram": "https://www.instagram.com/lngymfitnesscenter"
+  },
+  {
+    "id": "trainer-4",
+    "name": "{{TRAINER_4_NAME}}",
+    "role": "Private Coach",
+    "bio": "{{TRAINER_4_BIO}}",
+    "image": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&q=85",
+    "instagram": "https://www.instagram.com/lngymfitnesscenter"
+  }
+]

@@ -1,0 +1,81 @@
+{
+  "tiers": [
+    {
+      "id": "monthly",
+      "name": "Monthly",
+      "price": "{{PRICE_MONTHLY_PLACEHOLDER}}",
+      "period": "per month",
+      "summary": "Try the room. Train the week. Decide.",
+      "features": [
+        "Full floor access",
+        "Group classes",
+        "One assessment with a coach",
+        "Locker on a daily basis"
+      ],
+      "highlighted": false,
+      "cta": "Start monthly"
+    },
+    {
+      "id": "annual",
+      "name": "Annual",
+      "price": "{{PRICE_ANNUAL_PLACEHOLDER}}",
+      "period": "per year",
+      "summary": "The way we actually want you to train. Twelve months, programmed.",
+      "features": [
+        "Everything in Quarterly",
+        "Quarterly programme review",
+        "Two private sessions per month",
+        "Reserved locker",
+        "Two guest passes"
+      ],
+      "highlighted": true,
+      "cta": "Commit annually"
+    },
+    {
+      "id": "quarterly",
+      "name": "Quarterly",
+      "price": "{{PRICE_QUARTERLY_PLACEHOLDER}}",
+      "period": "per quarter",
+      "summary": "A real training block. Long enough to see progress.",
+      "features": [
+        "Everything in Monthly",
+        "Programmed strength block",
+        "Two group-class bookings per day",
+        "Body composition baseline"
+      ],
+      "highlighted": false,
+      "cta": "Train quarterly"
+    }
+  ],
+  "comparison": [
+    { "feature": "Open floor access", "monthly": true, "quarterly": true, "annual": true },
+    { "feature": "Group classes", "monthly": "Limited", "quarterly": "Unlimited", "annual": "Unlimited" },
+    { "feature": "Strength programme", "monthly": false, "quarterly": true, "annual": true },
+    { "feature": "Private sessions", "monthly": false, "quarterly": false, "annual": "2 / month" },
+    { "feature": "Programme review", "monthly": false, "quarterly": false, "annual": "Quarterly" },
+    { "feature": "Guest passes", "monthly": false, "quarterly": "1", "annual": "2" },
+    { "feature": "Locker", "monthly": "Daily", "quarterly": "Daily", "annual": "Reserved" }
+  ],
+  "faq": [
+    {
+      "q": "Do I need to be fit to join?",
+      "a": "No. Every new member starts with a coach who watches movement and writes a starting plan. Beginners are the people we are best at."
+    },
+    {
+      "q": "Can I freeze my membership?",
+      "a": "Yes. Quarterly and Annual members can freeze for up to 30 days per year, no questions asked. Travel, work, recovery — life happens."
+    },
+    {
+      "q": "Is there a trial?",
+      "a": "Yes. A complimentary first session with a coach. Book it from the contact page or call us directly."
+    },
+    {
+      "q": "What is included in the assessment?",
+      "a": "Movement screen, a short conversation about goals, a baseline of three lifts, and a programme for the first two weeks."
+    },
+    {
+      "q": "Do you offer family rates?",
+      "a": "Yes. Two members from the same household receive a 15% discount on Annual. Speak to the front desk."
+    }
+  ]
+}

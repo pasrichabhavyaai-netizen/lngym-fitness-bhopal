@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "LN Gym & Fitness Center",
+    "shortName": "LN Gym",
+    "mark": "LN",
+    "tagline": "Strength as a practice."
+  },
+  "location": {
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "address": "163/3D, Saket Nagar, Habib Ganj, Bhopal, Madhya Pradesh 462024",
+    "neighborhood": "Saket Nagar",
+    "geo": {
+      "lat": 23.2152,
+      "lng": 77.4416
+    }
+  },
+  "contact": {
+    "phone": "+91 78690 59310",
+    "phoneDisplay": "+91 78690 59310",
+    "phoneE164": "+917869059310",
+    "email": "{{EMAIL_PLACEHOLDER}}",
+    "instagram": "https://www.instagram.com/lngymfitnesscenter",
+    "instagramHandle": "@lngymfitnesscenter"
+  },
+  "rating": {
+    "value": 4.2,
+    "count": 58,
+    "source": "Google"
+  },
+  "hours": [
+    { "label": "Monday — Friday", "value": "{{HOURS_WEEKDAY_PLACEHOLDER}}" },
+    { "label": "Saturday", "value": "{{HOURS_SATURDAY_PLACEHOLDER}}" },
+    { "label": "Sunday", "value": "{{HOURS_SUNDAY_PLACEHOLDER}}" }
+  ],
+  "stats": [
+    { "label": "Members trained", "value": 1200, "suffix": "+" },
+    { "label": "Years in Bhopal", "value": 8, "suffix": "" },
+    { "label": "Certified coaches", "value": 7, "suffix": "" },
+    { "label": "Programs offered", "value": 12, "suffix": "" }
+  ],
+  "instagramTiles": [
+    "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800&q=80",
+    "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80",
+    "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=800&q=80",
+    "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=800&q=80",
+    "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=800&q=80",
+    "https://images.unsplash.com/photo-1532029837206-abbe2b7620e3?w=800&q=80"
+  ],
+  "imagery": {
+    "hero": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=2400&q=85",
+    "identity": "https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1600&q=85",
+    "ctaBanner": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=2400&q=85",
+    "programsHero": "https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=2400&q=85",
+    "membershipHero": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=2400&q=85",
+    "contactHero": "https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=2400&q=85"
+  }
+}
